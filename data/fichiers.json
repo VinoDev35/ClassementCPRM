@@ -190,5 +190,61 @@
         "type": "MTT",
         "date": "2026-11-19",
         "classement": true
+    },
+    {
+        "id": "drive-1PbiHqLCqOFAy4R3rDY_ABirvk4oqc3ZF",
+        "name": "26-11-26_Deepstack_6_HU.csv",
+        "path": "csv/MTT/26-11-26_Deepstack_6_HU.csv",
+        "type": "MTT",
+        "date": "2026-11-26",
+        "classement": true
+    },
+    {
+        "id": "drive-1JnDvaB_HQGKB9c_8SxRKB4RQzYuuDdOc",
+        "name": "26-12-03_Cash.csv",
+        "path": "csv/CASH/26-12-03_Cash.csv",
+        "type": "CASH",
+        "date": "2026-12-03",
+        "classement": true
+    },
+    {
+        "id": "drive-1S3U-KSQbLFgt3xXSFL9ADNi39pPHqLnM",
+        "name": "26-12-03_SnG_1_01.csv",
+        "path": "csv/SnG/26-12-03_SnG_1_01.csv",
+        "type": "SNG",
+        "date": "2026-12-03",
+        "classement": true
+    },
+    {
+        "id": "drive-1E3MuY8MEJL0D5KUzhOYpZdFC6wNmmYZt",
+        "name": "26-12-03_SnG_1_02.csv",
+        "path": "csv/SnG/26-12-03_SnG_1_02.csv",
+        "type": "SNG",
+        "date": "2026-12-03",
+        "classement": true
+    },
+    {
+        "id": "drive-18ZHFSVc_P9MJfhBRXLAkL3ugeMFjPPzW",
+        "name": "26-12-03_SnG_1_03.csv",
+        "path": "csv/SnG/26-12-03_SnG_1_03.csv",
+        "type": "SNG",
+        "date": "2026-12-03",
+        "classement": true
+    },
+    {
+        "id": "drive-1c3r-FSmtcQQbLXs4nlH7cjdakiqqsjq4",
+        "name": "26-12-03_SnG_Turbo_1.csv",
+        "path": "csv/SnG%20Turbo/26-12-03_SnG_Turbo_1.csv",
+        "type": "SNGT",
+        "date": "2026-12-03",
+        "classement": true
+    },
+    {
+        "id": "drive-1Tnl9UA_TnarogY1NHA489mjQSZ-9fE9A",
+        "name": "26-12-03_SnG_Turbo_2.csv",
+        "path": "csv/SnG%20Turbo/26-12-03_SnG_Turbo_2.csv",
+        "type": "SNGT",
+        "date": "2026-12-03",
+        "classement": true
     }
 ]
