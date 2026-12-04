@@ -1,0 +1,101 @@
+/* =====================================================================
+   style.css — PAGE PUBLIQUE (téléphone + écran 1920×1080)
+   Couleurs définies une seule fois ci-dessous.
+   ===================================================================== */
+:root {
+  --vert: #0C8E36;
+  --vert-clair: #7fdc8f;
+  --rouge: #BA010D;
+  --carte: #141414;
+  --bord: #2c2c2c;
+  --gris: #8a8a8a;
+  --gris-clair: #bdbdbd;
+}
+* { box-sizing: border-box; min-width: 0; }
+html { background: #000; }
+body { margin: 0; background: #000; color: #fff; font-family: Montserrat, "Segoe UI", Arial, sans-serif; }
+.page { max-width: 1920px; margin: 0 auto; padding: 18px 16px 40px; display: flex; flex-direction: column; gap: 14px; }
+.anton, h1, .nom, .reel, .valeur, .rang { font-family: Anton, Impact, sans-serif; font-weight: 400; }
+
+/* En-tête */
+.entete { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.entete img { width: 44px; height: 44px; }
+h1 { margin: 0; font-size: 24px; line-height: 1.05; letter-spacing: .5px; flex: 1 1 160px; }
+.maj { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; background: var(--carte); border-radius: 12px; padding: 8px 8px 8px 12px; font-size: 13px; color: var(--gris-clair); font-weight: 600; }
+#actualiser { min-height: 44px; padding: 0 16px; border: 0; border-radius: 10px; background: #fff; color: #000; font: inherit; font-weight: 800; cursor: pointer; }
+
+/* Compteurs */
+.compteurs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; text-align: center; }
+.compteur { background: var(--carte); border-radius: 12px; padding: 10px 4px; }
+.compteur .valeur { font-size: 34px; line-height: 1; }
+.compteur .legende { font-size: 11px; font-weight: 700; color: var(--gris-clair); }
+
+/* Top 3 */
+.top3 { display: flex; flex-direction: column; gap: 8px; }
+.podium { display: flex; align-items: center; gap: 12px; padding: 10px 14px; border-radius: 12px; background: #1e1e1e; border: 1px solid #3a3a3a; }
+.podium:first-child { background: var(--vert); border-color: var(--vert); }
+.rang { font-size: 30px; width: 24px; line-height: 1; }
+.podium .infos { flex: 1; }
+.podium .nom { font-size: 20px; text-transform: uppercase; line-height: 1.1; }
+.podium .sous { font-size: 12px; font-weight: 700; }
+.podium .reel { font-size: 26px; line-height: 1; text-align: right; }
+.podium .reel small { display: block; font-family: Montserrat, sans-serif; font-size: 10px; font-weight: 800; letter-spacing: 1.2px; }
+.mention { margin: 4px 0 0; font-size: 12px; color: var(--gris-clair); }
+
+/* Recherche */
+.recherche { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 700; }
+.recherche input { padding: 12px; border-radius: 10px; border: 1px solid #3a3a3a; background: var(--carte); color: #fff; font: inherit; font-size: 16px; }
+
+/* Cartes des équipes */
+.grille { display: flex; flex-direction: column; gap: 10px; }
+.carte { background: var(--carte); border: 1px solid var(--bord); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 3px; }
+.carte .nom { font-size: 22px; line-height: 1.1; text-transform: uppercase; color: #fff; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.carte .pseudos { font-size: 12px; color: var(--gris); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.carte .ligne { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-top: 4px; }
+.carte .reel { font-size: 30px; line-height: 1; }
+.carte .minmax { font-size: 12px; color: var(--gris-clair); text-align: right; line-height: 1.35; }
+.carte .minmax b { color: var(--vert-clair); }
+.pastilles { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 4px; }
+.pastille { padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 700; background: #3a3a3a; color: #cfcfcf; white-space: nowrap; }
+.pastille.enjeu { background: var(--vert); color: #fff; }
+.pastille.non { background: #222; color: #8a8a8a; }
+.pastille.vainqueur { background: #ffd34d; color: #000; }
+.vide { text-align: center; color: var(--gris-clair); font-weight: 700; padding: 40px 0; }
+.fin .carte .reel { font-size: 36px; }
+
+/* ---------- Grand écran (vidéoprojecteur 1920×1080) ---------- */
+@media (min-width: 1400px) {
+  html, body { height: 100%; overflow: hidden; }
+  .page { height: 100vh; padding: 2.6vh 2.4vw; gap: 1.6vh; }
+  .entete { flex-wrap: nowrap; gap: 16px; }
+  .entete img { width: 6vh; height: 6vh; }
+  h1 { font-size: 4.4vh; flex: 1; }
+  .maj { width: auto; background: none; padding: 0; font-size: 1.5vh; }
+  #actualiser { display: none; }
+  .compteurs { display: flex; gap: 14px; }
+  .compteurs[hidden] { display: none; }
+  .compteur { flex: 1; display: flex; align-items: center; justify-content: center; gap: 14px; padding: 1vh; }
+  .compteur .valeur { font-size: 4.4vh; }
+  .compteur .legende { font-size: 1.5vh; }
+  .top3 { flex-direction: row; gap: 16px; }
+  .podium { flex: 1; padding: 1.4vh 22px; border-radius: 16px; gap: 18px; }
+  .rang { font-size: 6vh; width: auto; }
+  .podium .nom { font-size: 2.8vh; }
+  .podium .sous { font-size: 1.5vh; }
+  .podium .reel { font-size: 4.6vh; }
+  .podium .reel small { font-size: 1.1vh; }
+  .mention { font-size: 1.35vh; margin-top: -.4vh; }
+  .recherche { display: none !important; }
+  .grille { display: grid; grid-template-columns: repeat(var(--colonnes, 6), minmax(0, 1fr)); grid-auto-rows: 1fr; gap: 1.1vh 12px; flex: 1; min-height: 0; }
+  .carte { padding: 1.2vh 16px; justify-content: center; }
+  .carte .nom { font-size: 2.2vh; }
+  .carte .pseudos { font-size: 1.15vh; }
+  .carte .reel { font-size: 3.1vh; }
+  .carte .minmax { font-size: 1.1vh; }
+  .pastille { font-size: 1vh; padding: 2px 8px; }
+  .fin .carte .reel { font-size: 4vh; }
+  .fin .carte .nom { font-size: 2.4vh; }
+  .fin .carte .pseudos { font-size: 1.35vh; }
+}
+
+[hidden] { display: none !important; }

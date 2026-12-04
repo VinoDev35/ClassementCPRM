@@ -1,0 +1,12 @@
+{
+ "version": 1,
+ "phase": "attente",
+ "tournois": [
+  { "cle": "chaos", "nom": "Mystery Bounty Chaos", "restants": 0, "inscrits": 0, "vainqueur": null },
+  { "cle": "turbo", "nom": "Turbo Classique", "restants": 0, "inscrits": 0, "vainqueur": null }
+ ],
+ "enveloppes": { "restantes": 24, "total": 24 },
+ "top3": [],
+ "equipes": [],
+ "majLe": null
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokerthon 2026 · Stacks des équipes</title>
+<meta name="description" content="Suivi en direct des tournois du matin et des stacks des équipes du Pokerthon 2026, au profit de l'AFM-Téléthon.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <header class="entete">
+    <img src="img/logo-cprm.png" alt="Logo CPRM">
+    <img src="img/logo-afm.png" alt="Logo AFM-Téléthon">
+    <h1 id="titre">POKERTHON 2026</h1>
+    <div class="maj">
+      <span id="maj">Chargement…</span>
+      <button id="actualiser" type="button">Actualiser</button>
+    </div>
+  </header>
+
+  <section class="compteurs" id="compteurs" hidden></section>
+
+  <section id="bloc-top3" hidden>
+    <div class="top3" id="top3"></div>
+    <p class="mention" id="mention"></p>
+  </section>
+
+  <label class="recherche" id="bloc-recherche" hidden>
+    <span>Retrouver mon équipe</span>
+    <input type="search" id="recherche" placeholder="Nom d'équipe ou pseudo" autocomplete="off">
+  </label>
+
+  <section class="grille" id="equipes"></section>
+  <p class="vide" id="vide" hidden></p>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

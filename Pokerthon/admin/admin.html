@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pokerthon 2026 · Admin</title>
+<!-- Polices (si Internet est coupé, une police système prend le relais) -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Montserrat:wght@500;600;700;800&display=swap">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<header class="entete">
+  <div class="marque">
+    <img src="img/logo-cprm.png" alt="Logo CPRM">
+    <img src="img/logo-afm.png" alt="Logo AFM-Téléthon">
+    <span>POKERTHON 2026 · ADMIN</span>
+  </div>
+  <nav class="onglets" aria-label="Onglets">
+    <button data-action="onglet" data-onglet="preparation">Préparation</button>
+    <button data-action="onglet" data-onglet="matin">Matin</button>
+    <button data-action="onglet" data-onglet="classement">Classement</button>
+  </nav>
+  <div class="actions-entete">
+    <span id="statut-pub" class="statut-pub"></span>
+    <button class="btn" data-action="ouvrir-superposition">Ouvrir l'affichage</button>
+    <button class="btn" data-action="exporter-sauvegarde">Exporter la sauvegarde</button>
+  </div>
+</header>
+
+<main id="contenu"></main>
+
+<dialog id="modale"></dialog>
+<div id="notifications" aria-live="polite"></div>
+
+<!-- L'ordre des scripts compte : réglages, données, puis écrans en dernier -->
+<script src="js/config.js"></script>
+<script src="js/enveloppes.js"></script>
+<script src="js/donnees.js"></script>
+<script src="js/import.js"></script>
+<script src="js/calculs.js"></script>
+<script src="js/publication.js"></script>
+<script src="js/ecrans.js"></script>
+</body>
+</html>
