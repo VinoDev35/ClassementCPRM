@@ -5,20 +5,20 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 16,
+   "restants": 14,
    "inscrits": 27,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 17,
+   "restants": 16,
    "inscrits": 26,
    "vainqueur": null
   }
  ],
  "enveloppes": {
-  "restantes": 16,
+  "restantes": 15,
   "total": 24
  },
  "top3": [
@@ -30,7 +30,7 @@
    ],
    "reel": 560000,
    "min": 600000,
-   "max": 1485000,
+   "max": 1460000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -43,7 +43,7 @@
    ],
    "reel": 110000,
    "min": 150000,
-   "max": 1035000,
+   "max": 1010000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -56,7 +56,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1470000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -135,11 +135,11 @@
     "Naturel",
     "FireslingR"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 985000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 100000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -163,7 +163,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1470000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -176,7 +176,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 985000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -189,7 +189,7 @@
    ],
    "reel": 560000,
    "min": 600000,
-   "max": 1485000,
+   "max": 1460000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -203,7 +203,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1445000,
+   "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -216,7 +216,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1445000,
+   "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -230,7 +230,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1445000,
+   "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -256,7 +256,7 @@
    ],
    "reel": 110000,
    "min": 150000,
-   "max": 1035000,
+   "max": 1010000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -280,11 +280,11 @@
     "Lone974",
     "GoulBzh"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1445000,
+   "max": 560000,
    "enJeu": true,
-   "chaos": "enjeu",
+   "chaos": "elimine",
    "turbo": "enjeu"
   },
   {
@@ -295,7 +295,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 985000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -308,7 +308,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1445000,
+   "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -321,7 +321,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1445000,
+   "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -334,7 +334,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1445000,
+   "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -347,7 +347,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 985000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -371,8 +371,8 @@
     "Bayern2Monik",
     "PayePourVoir"
    ],
-   "reel": 20000,
-   "min": 100000,
+   "reel": 45000,
+   "min": 125000,
    "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -411,13 +411,13 @@
     "bzhlesuisse",
     "Gelo35"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1445000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T12:42:21.351Z"
+ "majLe": "2026-12-05T12:58:21.346Z"
 }
