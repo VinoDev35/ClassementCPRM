@@ -5,7 +5,7 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 8,
+   "restants": 7,
    "inscrits": 27,
    "vainqueur": null
   },
@@ -18,7 +18,7 @@
   }
  ],
  "enveloppes": {
-  "restantes": 7,
+  "restantes": 6,
   "total": 24
  },
  "top3": [
@@ -29,8 +29,8 @@
     "Osorio"
    ],
    "reel": 560000,
-   "min": 610000,
-   "max": 1235000,
+   "min": 635000,
+   "max": 1210000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -42,21 +42,21 @@
     "Manigoldo"
    ],
    "reel": 260000,
-   "min": 310000,
-   "max": 935000,
+   "min": 335000,
+   "max": 910000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
   },
   {
-   "nom": "Laurel et Hardy",
+   "nom": "Les gambleurs",
    "pseudos": [
-    "vincesou35",
-    "Jaguar",
-    "Sinrany"
+    "Melvin",
+    "legalshot",
+    "salonic"
    ],
-   "reel": 20000,
-   "min": 195000,
+   "reel": 45000,
+   "min": 245000,
    "max": 1195000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -189,8 +189,8 @@
     "Osorio"
    ],
    "reel": 560000,
-   "min": 610000,
-   "max": 1235000,
+   "min": 635000,
+   "max": 1210000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -203,8 +203,8 @@
     "Sinrany"
    ],
    "reel": 20000,
-   "min": 195000,
-   "max": 1195000,
+   "min": 220000,
+   "max": 1170000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -215,11 +215,11 @@
     "XERWAX",
     "Pem_Ads"
    ],
-   "reel": 60000,
-   "min": 110000,
-   "max": 735000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "reel": 100000,
+   "min": 100000,
+   "max": 100000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -229,8 +229,8 @@
     "legalshot",
     "salonic"
    ],
-   "reel": 20000,
-   "min": 195000,
+   "reel": 45000,
+   "min": 245000,
    "max": 1195000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -242,9 +242,9 @@
     "w4rren",
     "Torzak"
    ],
-   "reel": 100000,
-   "min": 100000,
-   "max": 100000,
+   "reel": 110000,
+   "min": 110000,
+   "max": 110000,
    "enJeu": false,
    "chaos": "elimine",
    "turbo": "elimine"
@@ -256,8 +256,8 @@
     "swidi"
    ],
    "reel": 110000,
-   "min": 160000,
-   "max": 785000,
+   "min": 185000,
+   "max": 760000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -334,8 +334,8 @@
     "Manigoldo"
    ],
    "reel": 260000,
-   "min": 310000,
-   "max": 935000,
+   "min": 335000,
+   "max": 910000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -373,8 +373,8 @@
     "PayePourVoir"
    ],
    "reel": 85000,
-   "min": 135000,
-   "max": 760000,
+   "min": 160000,
+   "max": 735000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -413,12 +413,12 @@
     "Gelo35"
    ],
    "reel": 85000,
-   "min": 135000,
-   "max": 760000,
+   "min": 160000,
+   "max": 735000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:36:21.351Z"
+ "majLe": "2026-12-05T13:38:21.344Z"
 }
