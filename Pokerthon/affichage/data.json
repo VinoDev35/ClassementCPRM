@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 24,
-   "inscrits": 24,
+   "restants": 25,
+   "inscrits": 25,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 24,
-   "inscrits": 24,
+   "restants": 25,
+   "inscrits": 25,
    "vainqueur": null
   }
  ],
@@ -135,6 +135,19 @@
     "vincesou35",
     "Factory172",
     "Jaguar"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Les déglingos",
+   "pseudos": [
+    "XERWAX",
+    "Pem_Ads"
    ],
    "reel": 20000,
    "min": 100000,
@@ -341,5 +354,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T09:08:21.497Z"
+ "majLe": "2026-12-05T09:16:21.494Z"
 }
