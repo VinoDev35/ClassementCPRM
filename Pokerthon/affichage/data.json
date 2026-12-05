@@ -5,7 +5,7 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 17,
+   "restants": 16,
    "inscrits": 27,
    "vainqueur": null
   },
@@ -18,10 +18,23 @@
   }
  ],
  "enveloppes": {
-  "restantes": 17,
+  "restantes": 16,
   "total": 24
  },
  "top3": [
+  {
+   "nom": "LA CLIC",
+   "pseudos": [
+    "LECOLVERT",
+    "Osorio"
+   ],
+   "reel": 560000,
+   "min": 600000,
+   "max": 1485000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "elimine"
+  },
   {
    "nom": "Les Licornes",
    "pseudos": [
@@ -30,7 +43,7 @@
    ],
    "reel": 110000,
    "min": 150000,
-   "max": 1535000,
+   "max": 1035000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -43,24 +56,10 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1970000,
+   "max": 1470000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
-  },
-  {
-   "nom": "Brelan d'Hommes",
-   "pseudos": [
-    "neerg",
-    "noah_ma",
-    "Axel"
-   ],
-   "reel": 100000,
-   "min": 100000,
-   "max": 100000,
-   "enJeu": false,
-   "chaos": "elimine",
-   "turbo": "elimine"
   }
  ],
  "equipes": [
@@ -138,7 +137,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1485000,
+   "max": 985000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -164,7 +163,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1970000,
+   "max": 1470000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -177,7 +176,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1485000,
+   "max": 985000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -188,8 +187,8 @@
     "LECOLVERT",
     "Osorio"
    ],
-   "reel": 60000,
-   "min": 100000,
+   "reel": 560000,
+   "min": 600000,
    "max": 1485000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -204,7 +203,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -217,7 +216,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -231,7 +230,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -257,7 +256,7 @@
    ],
    "reel": 110000,
    "min": 150000,
-   "max": 1535000,
+   "max": 1035000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -268,11 +267,11 @@
     "Scharlen_91",
     "niko bellic"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1945000,
+   "max": 560000,
    "enJeu": true,
-   "chaos": "enjeu",
+   "chaos": "elimine",
    "turbo": "enjeu"
   },
   {
@@ -283,7 +282,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -296,7 +295,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1485000,
+   "max": 985000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -309,7 +308,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -322,7 +321,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -335,7 +334,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -348,7 +347,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1485000,
+   "max": 985000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -374,7 +373,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -414,11 +413,11 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1945000,
+   "max": 1445000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T12:36:21.339Z"
+ "majLe": "2026-12-05T12:42:21.351Z"
 }
