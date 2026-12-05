@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 21,
-   "inscrits": 21,
+   "restants": 23,
+   "inscrits": 23,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 21,
-   "inscrits": 21,
+   "restants": 23,
+   "inscrits": 23,
    "vainqueur": null
   }
  ],
@@ -95,6 +95,19 @@
    "pseudos": [
     "tkr-35",
     "teteil"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Jabba The Bluff",
+   "pseudos": [
+    "Anakim",
+    "Skybluffer"
    ],
    "reel": 20000,
    "min": 100000,
@@ -198,7 +211,6 @@
   {
    "nom": "OH BB",
    "pseudos": [
-    "XERWAX",
     "Kylian7",
     "Kapla"
    ],
@@ -227,6 +239,19 @@
    "pseudos": [
     "NEWCHALLENGER",
     "Manigoldo"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Sexion d'assaut",
+   "pseudos": [
+    "MathisLrg",
+    "gims449"
    ],
    "reel": 20000,
    "min": 100000,
@@ -302,5 +327,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T09:04:21.340Z"
+ "majLe": "2026-12-05T09:06:21.350Z"
 }
