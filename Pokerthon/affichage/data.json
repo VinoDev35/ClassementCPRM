@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 26,
+   "restants": 25,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -147,12 +147,12 @@
     "LECOLVERT",
     "Osorio"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 2020000,
+   "max": 1560000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Laurel et Hardy",
@@ -379,5 +379,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T11:08:21.339Z"
+ "majLe": "2026-12-05T11:12:21.337Z"
 }
