@@ -5,20 +5,20 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 18,
+   "restants": 17,
    "inscrits": 27,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 22,
+   "restants": 20,
    "inscrits": 26,
    "vainqueur": null
   }
  ],
  "enveloppes": {
-  "restantes": 18,
+  "restantes": 17,
   "total": 24
  },
  "top3": [
@@ -28,8 +28,8 @@
     "The Max",
     "swidi"
    ],
-   "reel": 85000,
-   "min": 125000,
+   "reel": 110000,
+   "min": 150000,
    "max": 1535000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -43,7 +43,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -69,11 +69,11 @@
     "Philluck",
     "bakounine"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1970000,
+   "max": 560000,
    "enJeu": true,
-   "chaos": "enjeu",
+   "chaos": "elimine",
    "turbo": "enjeu"
   },
   {
@@ -135,12 +135,12 @@
     "Naturel",
     "FireslingR"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1485000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "GUY XVI",
@@ -163,7 +163,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -174,12 +174,12 @@
     "Anakim",
     "Skybluffer"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1485000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "LA CLIC",
@@ -189,7 +189,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1510000,
+   "max": 1485000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -203,7 +203,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -216,7 +216,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -230,7 +230,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -254,8 +254,8 @@
     "The Max",
     "swidi"
    ],
-   "reel": 85000,
-   "min": 125000,
+   "reel": 110000,
+   "min": 150000,
    "max": 1535000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -269,7 +269,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -282,7 +282,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -295,7 +295,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -308,7 +308,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -321,7 +321,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -334,7 +334,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -347,7 +347,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1510000,
+   "max": 1485000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -373,7 +373,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -413,11 +413,11 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1970000,
+   "max": 1945000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T12:24:21.352Z"
+ "majLe": "2026-12-05T12:26:21.350Z"
 }
