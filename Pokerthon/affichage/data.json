@@ -12,13 +12,13 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 24,
+   "restants": 23,
    "inscrits": 26,
    "vainqueur": null
   }
  ],
  "enveloppes": {
-  "restantes": 23,
+  "restantes": 22,
   "total": 24
  },
  "top3": [],
@@ -201,12 +201,12 @@
     "w4rren",
     "Torzak"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 100000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Les Licornes",
@@ -379,5 +379,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T11:14:21.347Z"
+ "majLe": "2026-12-05T11:18:21.340Z"
 }
