@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 13,
-   "inscrits": 13,
+   "restants": 14,
+   "inscrits": 14,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 12,
-   "inscrits": 12,
+   "restants": 13,
+   "inscrits": 13,
    "vainqueur": null
   }
  ],
@@ -116,6 +116,19 @@
    "turbo": "enjeu"
   },
   {
+   "nom": "Moustache team",
+   "pseudos": [
+    "maelann",
+    "nan9th"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
    "nom": "Oui oui",
    "pseudos": [
     "mathis3535",
@@ -182,9 +195,10 @@
    "turbo": "enjeu"
   },
   {
-   "nom": "Trace de pneu",
+   "nom": "Traces de pneus",
    "pseudos": [
     "BB2k",
+    "bzhlesuisse",
     "Gelo35"
    ],
    "reel": 20000,
@@ -195,5 +209,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:54:21.344Z"
+ "majLe": "2026-12-05T08:56:21.345Z"
 }
