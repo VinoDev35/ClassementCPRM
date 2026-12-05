@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 12,
+   "restants": 11,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -41,12 +41,12 @@
     "NEWCHALLENGER",
     "Manigoldo"
    ],
-   "reel": 220000,
+   "reel": 260000,
    "min": 300000,
-   "max": 1420000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Les Licornes",
@@ -332,12 +332,12 @@
     "NEWCHALLENGER",
     "Manigoldo"
    ],
-   "reel": 220000,
+   "reel": 260000,
    "min": 300000,
-   "max": 1420000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Sexion d'assaut",
@@ -419,5 +419,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:12:21.338Z"
+ "majLe": "2026-12-05T13:14:21.337Z"
 }
