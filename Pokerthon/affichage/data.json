@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 16,
+   "restants": 14,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -214,12 +214,12 @@
     "XERWAX",
     "Pem_Ads"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 1420000,
+   "max": 960000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Les gambleurs",
@@ -384,12 +384,12 @@
     "Bouma35",
     "tipennoo"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 100000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Team Picsou",
@@ -419,5 +419,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:00:21.339Z"
+ "majLe": "2026-12-05T13:02:21.341Z"
 }
