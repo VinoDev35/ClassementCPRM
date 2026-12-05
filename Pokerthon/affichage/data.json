@@ -5,7 +5,7 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 24,
+   "restants": 23,
    "inscrits": 27,
    "vainqueur": null
   },
@@ -70,11 +70,11 @@
     "Bigi353",
     "mnardin"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 2020000,
+   "max": 560000,
    "enJeu": true,
-   "chaos": "enjeu",
+   "chaos": "elimine",
    "turbo": "enjeu"
   },
   {
@@ -379,5 +379,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T11:02:21.342Z"
+ "majLe": "2026-12-05T11:04:21.344Z"
 }
