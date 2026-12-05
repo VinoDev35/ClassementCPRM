@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 10,
-   "inscrits": 10,
+   "restants": 13,
+   "inscrits": 13,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 9,
-   "inscrits": 9,
+   "restants": 12,
+   "inscrits": 12,
    "vainqueur": null
   }
  ],
@@ -23,6 +23,20 @@
  },
  "top3": [],
  "equipes": [
+  {
+   "nom": "Brelan d'Hommes",
+   "pseudos": [
+    "neerg",
+    "noah_ma",
+    "Axel"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
   {
    "nom": "Chaussettes Trouées",
    "pseudos": [
@@ -61,6 +75,32 @@
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "non"
+  },
+  {
+   "nom": "Les Licornes",
+   "pseudos": [
+    "The Max",
+    "swidi"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Les poneys",
+   "pseudos": [
+    "Scharlen_91",
+    "niko bellic"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
   },
   {
    "nom": "Los Fishos Hermanos",
@@ -155,5 +195,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:52:21.339Z"
+ "majLe": "2026-12-05T08:54:21.344Z"
 }
