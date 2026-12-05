@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 20,
+   "restants": 19,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -49,10 +49,11 @@
    "turbo": "enjeu"
   },
   {
-   "nom": "Les Kinés ou pas",
+   "nom": "Brelan d'Hommes",
    "pseudos": [
-    "w4rren",
-    "Torzak"
+    "neerg",
+    "noah_ma",
+    "Axel"
    ],
    "reel": 100000,
    "min": 100000,
@@ -83,12 +84,12 @@
     "noah_ma",
     "Axel"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 100000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Chaussettes Trouées",
@@ -419,5 +420,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T12:26:21.350Z"
+ "majLe": "2026-12-05T12:28:21.344Z"
 }
