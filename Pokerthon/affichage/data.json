@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 8,
-   "inscrits": 8,
+   "restants": 10,
+   "inscrits": 10,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 7,
-   "inscrits": 7,
+   "restants": 9,
+   "inscrits": 9,
    "vainqueur": null
   }
  ],
@@ -21,56 +21,17 @@
   "restantes": 24,
   "total": 24
  },
- "top3": [
-  {
-   "nom": "Chaussettes Trouées",
-   "pseudos": [
-    "Merzhin",
-    "Happy"
-   ],
-   "reel": 20000,
-   "min": 145000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Edwynn & Matheo",
-   "pseudos": [
-    "Bigi353",
-    "mnardin"
-   ],
-   "reel": 20000,
-   "min": 145000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Los Fishos Hermanos",
-   "pseudos": [
-    "Lone974",
-    "GoulBzh"
-   ],
-   "reel": 20000,
-   "min": 145000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  }
- ],
+ "top3": [],
  "equipes": [
   {
    "nom": "Chaussettes Trouées",
    "pseudos": [
     "Merzhin",
-    "Happy"
+    "Happy",
+    "Drac"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -83,7 +44,7 @@
     "mnardin"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -95,7 +56,7 @@
     "legalshot"
    ],
    "reel": 20000,
-   "min": 70000,
+   "min": 60000,
    "max": 1520000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -108,7 +69,7 @@
     "GoulBzh"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -121,7 +82,20 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Réseau A-t-il'As ?",
+   "pseudos": [
+    "NEWCHALLENGER",
+    "Manigoldo"
+   ],
+   "reel": 20000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -135,7 +109,20 @@
     "Torzak"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Team Nord ouest",
+   "pseudos": [
+    "Bouma35",
+    "tipennoo"
+   ],
+   "reel": 20000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -148,7 +135,7 @@
     "ptiprout"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -161,12 +148,12 @@
     "Gelo35"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 100000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:50:21.333Z"
+ "majLe": "2026-12-05T08:52:21.339Z"
 }
