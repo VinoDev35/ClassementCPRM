@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 6,
+   "restants": 5,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -56,7 +56,7 @@
     "Sinrany"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 195000,
    "max": 1195000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -203,7 +203,7 @@
     "Sinrany"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 195000,
    "max": 1195000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -230,7 +230,7 @@
     "salonic"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 195000,
    "max": 1195000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -282,7 +282,7 @@
     "GoulBzh"
    ],
    "reel": 60000,
-   "min": 160000,
+   "min": 185000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -308,7 +308,7 @@
     "Kapla"
    ],
    "reel": 60000,
-   "min": 160000,
+   "min": 185000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -320,12 +320,12 @@
     "mathis3535",
     "manchot"
    ],
-   "reel": 60000,
+   "reel": 160000,
    "min": 160000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 160000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Réseau A-t-il'As ?",
@@ -360,7 +360,7 @@
     "LeMalouinFou"
    ],
    "reel": 60000,
-   "min": 160000,
+   "min": 185000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -420,5 +420,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:34:21.353Z"
+ "majLe": "2026-12-05T13:36:21.351Z"
 }
