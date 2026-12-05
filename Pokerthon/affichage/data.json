@@ -5,20 +5,20 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 12,
+   "restants": 11,
    "inscrits": 27,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 14,
+   "restants": 12,
    "inscrits": 26,
    "vainqueur": null
   }
  ],
  "enveloppes": {
-  "restantes": 11,
+  "restantes": 10,
   "total": 24
  },
  "top3": [
@@ -30,10 +30,23 @@
    ],
    "reel": 560000,
    "min": 600000,
-   "max": 1460000,
+   "max": 1260000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
+  },
+  {
+   "nom": "Réseau A-t-il'As ?",
+   "pseudos": [
+    "NEWCHALLENGER",
+    "Manigoldo"
+   ],
+   "reel": 220000,
+   "min": 300000,
+   "max": 1420000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
   },
   {
    "nom": "Les Licornes",
@@ -43,23 +56,10 @@
    ],
    "reel": 110000,
    "min": 150000,
-   "max": 1010000,
+   "max": 810000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
-  },
-  {
-   "nom": "Gwenan Du",
-   "pseudos": [
-    "ALLMAN24",
-    "valine77"
-   ],
-   "reel": 45000,
-   "min": 125000,
-   "max": 1445000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
   }
  ],
  "equipes": [
@@ -163,7 +163,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1445000,
+   "max": 1245000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -174,11 +174,11 @@
     "Anakim",
     "Skybluffer"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 960000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 100000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -189,7 +189,7 @@
    ],
    "reel": 560000,
    "min": 600000,
-   "max": 1460000,
+   "max": 1260000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -203,7 +203,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1420000,
+   "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -216,7 +216,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 960000,
+   "max": 760000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -230,7 +230,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1420000,
+   "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -256,7 +256,7 @@
    ],
    "reel": 110000,
    "min": 150000,
-   "max": 1010000,
+   "max": 810000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -267,12 +267,12 @@
     "Scharlen_91",
     "niko bellic"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 100000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Los Fishos Hermanos",
@@ -295,7 +295,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 960000,
+   "max": 760000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -321,7 +321,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1420000,
+   "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -332,8 +332,8 @@
     "NEWCHALLENGER",
     "Manigoldo"
    ],
-   "reel": 20000,
-   "min": 100000,
+   "reel": 220000,
+   "min": 300000,
    "max": 1420000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -373,7 +373,7 @@
    ],
    "reel": 45000,
    "min": 125000,
-   "max": 1445000,
+   "max": 1245000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -397,12 +397,12 @@
     "John",
     "ptiprout"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 100000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Traces de pneus",
@@ -413,11 +413,11 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 960000,
+   "max": 760000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:06:21.344Z"
+ "majLe": "2026-12-05T13:08:21.351Z"
 }
