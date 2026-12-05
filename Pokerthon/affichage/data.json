@@ -5,9 +5,9 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 2,
+   "restants": 1,
    "inscrits": 27,
-   "vainqueur": null
+   "vainqueur": "Traces de pneus"
   },
   {
    "cle": "turbo",
@@ -22,6 +22,20 @@
   "total": 24
  },
  "top3": [
+  {
+   "nom": "Traces de pneus",
+   "pseudos": [
+    "BB2k",
+    "bzhlesuisse",
+    "Gelo35"
+   ],
+   "reel": 685000,
+   "min": 685000,
+   "max": 685000,
+   "enJeu": false,
+   "chaos": "vainqueur",
+   "turbo": "elimine"
+  },
   {
    "nom": "LA CLIC",
    "pseudos": [
@@ -42,22 +56,9 @@
     "legalshot",
     "salonic"
    ],
-   "reel": 195000,
+   "reel": 495000,
    "min": 495000,
-   "max": 695000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "elimine"
-  },
-  {
-   "nom": "Réseau A-t-il'As ?",
-   "pseudos": [
-    "NEWCHALLENGER",
-    "Manigoldo"
-   ],
-   "reel": 485000,
-   "min": 485000,
-   "max": 485000,
+   "max": 495000,
    "enJeu": false,
    "chaos": "elimine",
    "turbo": "elimine"
@@ -229,11 +230,11 @@
     "legalshot",
     "salonic"
    ],
-   "reel": 195000,
+   "reel": 495000,
    "min": 495000,
-   "max": 695000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 495000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -412,13 +413,13 @@
     "bzhlesuisse",
     "Gelo35"
    ],
-   "reel": 185000,
-   "min": 485000,
+   "reel": 685000,
+   "min": 685000,
    "max": 685000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "enJeu": false,
+   "chaos": "vainqueur",
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T14:20:21.354Z"
+ "majLe": "2026-12-05T14:22:21.456Z"
 }
