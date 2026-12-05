@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 4,
+   "restants": 2,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -42,12 +42,12 @@
     "legalshot",
     "salonic"
    ],
-   "reel": 45000,
+   "reel": 195000,
    "min": 495000,
-   "max": 1045000,
+   "max": 695000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Réseau A-t-il'As ?",
@@ -202,12 +202,12 @@
     "Jaguar",
     "Sinrany"
    ],
-   "reel": 95000,
-   "min": 245000,
-   "max": 595000,
-   "enJeu": true,
+   "reel": 295000,
+   "min": 295000,
+   "max": 295000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Les déglingos",
@@ -229,12 +229,12 @@
     "legalshot",
     "salonic"
    ],
-   "reel": 45000,
+   "reel": 195000,
    "min": 495000,
-   "max": 1045000,
+   "max": 695000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Les Kinés ou pas",
@@ -282,7 +282,7 @@
     "GoulBzh"
    ],
    "reel": 60000,
-   "min": 210000,
+   "min": 360000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -308,7 +308,7 @@
     "Kapla"
    ],
    "reel": 60000,
-   "min": 210000,
+   "min": 360000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -420,5 +420,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T14:08:21.339Z"
+ "majLe": "2026-12-05T14:20:21.354Z"
 }
