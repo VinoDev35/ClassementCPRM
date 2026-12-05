@@ -5,8 +5,8 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 7,
-   "inscrits": 7,
+   "restants": 8,
+   "inscrits": 8,
    "vainqueur": null
   },
   {
@@ -29,7 +29,7 @@
     "mnardin"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -42,7 +42,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -56,7 +56,7 @@
     "Torzak"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -70,7 +70,7 @@
     "Merzhin"
    ],
    "reel": 20000,
-   "min": 95000,
+   "min": 70000,
    "max": 1520000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -83,11 +83,23 @@
     "mnardin"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
+  },
+  {
+   "nom": "Les gambleurs",
+   "pseudos": [
+    "legalshot"
+   ],
+   "reel": 20000,
+   "min": 70000,
+   "max": 1520000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "non"
   },
   {
    "nom": "Los Fishos Hermanos",
@@ -95,7 +107,7 @@
     "Lone974"
    ],
    "reel": 20000,
-   "min": 95000,
+   "min": 70000,
    "max": 1520000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -108,7 +120,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -122,7 +134,7 @@
     "Torzak"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -135,7 +147,7 @@
     "ptiprout"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -148,12 +160,12 @@
     "Gelo35"
    ],
    "reel": 20000,
-   "min": 220000,
+   "min": 195000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:30:21.338Z"
+ "majLe": "2026-12-05T08:36:21.499Z"
 }
