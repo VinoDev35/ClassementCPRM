@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 14,
-   "inscrits": 14,
+   "restants": 16,
+   "inscrits": 16,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 13,
-   "inscrits": 13,
+   "restants": 15,
+   "inscrits": 15,
    "vainqueur": null
   }
  ],
@@ -23,6 +23,19 @@
  },
  "top3": [],
  "equipes": [
+  {
+   "nom": "Bonnie and clyde",
+   "pseudos": [
+    "Philluck",
+    "bakounine"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
   {
    "nom": "Brelan d'Hommes",
    "pseudos": [
@@ -56,6 +69,19 @@
    "pseudos": [
     "Bigi353",
     "mnardin"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "LA CLIC",
+   "pseudos": [
+    "LECOLVERT",
+    "Osorio"
    ],
    "reel": 20000,
    "min": 100000,
@@ -209,5 +235,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:56:21.345Z"
+ "majLe": "2026-12-05T08:58:21.343Z"
 }
