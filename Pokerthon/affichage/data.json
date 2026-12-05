@@ -6,7 +6,7 @@
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
    "restants": 26,
-   "inscrits": 26,
+   "inscrits": 27,
    "vainqueur": null
   },
   {
@@ -57,11 +57,11 @@
     "Happy",
     "Drac"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 100000,
-   "max": 2020000,
+   "max": 560000,
    "enJeu": true,
-   "chaos": "enjeu",
+   "chaos": "elimine",
    "turbo": "enjeu"
   },
   {
@@ -76,6 +76,18 @@
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
+  },
+  {
+   "nom": "Factory172",
+   "pseudos": [
+    "Factory172"
+   ],
+   "reel": 20000,
+   "min": 60000,
+   "max": 1520000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "non"
   },
   {
    "nom": "Feu Naturel",
@@ -367,5 +379,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T09:22:21.341Z"
+ "majLe": "2026-12-05T10:12:21.349Z"
 }
