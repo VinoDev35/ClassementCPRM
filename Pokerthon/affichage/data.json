@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 16,
-   "inscrits": 16,
+   "restants": 18,
+   "inscrits": 18,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 15,
-   "inscrits": 15,
+   "restants": 18,
+   "inscrits": 18,
    "vainqueur": null
   }
  ],
@@ -78,6 +78,19 @@
    "turbo": "enjeu"
   },
   {
+   "nom": "Feu Naturel",
+   "pseudos": [
+    "Naturel",
+    "FireslingR"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
    "nom": "LA CLIC",
    "pseudos": [
     "LECOLVERT",
@@ -93,14 +106,15 @@
   {
    "nom": "Les gambleurs",
    "pseudos": [
-    "legalshot"
+    "legalshot",
+    "salonic"
    ],
    "reel": 20000,
-   "min": 60000,
-   "max": 1520000,
+   "min": 100000,
+   "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "non"
+   "turbo": "enjeu"
   },
   {
    "nom": "Les Licornes",
@@ -168,6 +182,19 @@
    "turbo": "enjeu"
   },
   {
+   "nom": "Président Fou",
+   "pseudos": [
+    "w4rren",
+    "LeMalouinFou"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
    "nom": "Réseau A-t-il'As ?",
    "pseudos": [
     "NEWCHALLENGER",
@@ -184,7 +211,6 @@
    "nom": "Sur un malentendu",
    "pseudos": [
     "Ex voto",
-    "LeMalouinFou",
     "Torzak"
    ],
    "reel": 20000,
@@ -235,5 +261,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:58:21.343Z"
+ "majLe": "2026-12-05T09:00:21.340Z"
 }
