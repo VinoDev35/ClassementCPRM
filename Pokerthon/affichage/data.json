@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 2,
-   "inscrits": 2,
+   "restants": 7,
+   "inscrits": 7,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 1,
-   "inscrits": 1,
+   "restants": 4,
+   "inscrits": 4,
    "vainqueur": null
   }
  ],
@@ -23,29 +23,44 @@
  },
  "top3": [
   {
-   "nom": "Team Picsou",
+   "nom": "Edwynn & Matheo",
    "pseudos": [
-    "John",
-    "ptiprout"
+    "Bigi353",
+    "mnardin"
    ],
    "reel": 20000,
-   "min": 820000,
+   "min": 245000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   },
   {
-   "nom": "Chaussettes Trouées",
+   "nom": "Oui oui",
    "pseudos": [
-    "Merzhin"
+    "mathis3535",
+    "manchot"
    ],
    "reel": 20000,
-   "min": 320000,
-   "max": 1520000,
+   "min": 245000,
+   "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "non"
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Sur un malentendu",
+   "pseudos": [
+    "Ex voto",
+    "LeMalouinFou",
+    "Torzak"
+   ],
+   "reel": 20000,
+   "min": 245000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
   }
  ],
  "equipes": [
@@ -55,11 +70,63 @@
     "Merzhin"
    ],
    "reel": 20000,
-   "min": 320000,
+   "min": 95000,
    "max": 1520000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "non"
+  },
+  {
+   "nom": "Edwynn & Matheo",
+   "pseudos": [
+    "Bigi353",
+    "mnardin"
+   ],
+   "reel": 20000,
+   "min": 245000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Los Fishos Hermanos",
+   "pseudos": [
+    "Lone974"
+   ],
+   "reel": 20000,
+   "min": 95000,
+   "max": 1520000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "non"
+  },
+  {
+   "nom": "Oui oui",
+   "pseudos": [
+    "mathis3535",
+    "manchot"
+   ],
+   "reel": 20000,
+   "min": 245000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Sur un malentendu",
+   "pseudos": [
+    "Ex voto",
+    "LeMalouinFou",
+    "Torzak"
+   ],
+   "reel": 20000,
+   "min": 245000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
   },
   {
    "nom": "Team Picsou",
@@ -68,12 +135,24 @@
     "ptiprout"
    ],
    "reel": 20000,
-   "min": 820000,
+   "min": 245000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
+  },
+  {
+   "nom": "Trace de pneu",
+   "pseudos": [
+    "BB2k"
+   ],
+   "reel": 20000,
+   "min": 95000,
+   "max": 1520000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "non"
   }
  ],
- "majLe": "2026-12-05T07:27:10.446Z"
+ "majLe": "2026-12-05T08:26:50.717Z"
 }
