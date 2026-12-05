@@ -12,8 +12,8 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 5,
-   "inscrits": 5,
+   "restants": 6,
+   "inscrits": 6,
    "vainqueur": null
   }
  ],
@@ -23,13 +23,26 @@
  },
  "top3": [
   {
+   "nom": "Chaussettes Trouées",
+   "pseudos": [
+    "Merzhin",
+    "Happy"
+   ],
+   "reel": 20000,
+   "min": 170000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
    "nom": "Edwynn & Matheo",
    "pseudos": [
     "Bigi353",
     "mnardin"
    ],
    "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -42,21 +55,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 195000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Sur un malentendu",
-   "pseudos": [
-    "Ex voto",
-    "LeMalouinFou",
-    "Torzak"
-   ],
-   "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -67,14 +66,15 @@
   {
    "nom": "Chaussettes Trouées",
    "pseudos": [
-    "Merzhin"
+    "Merzhin",
+    "Happy"
    ],
    "reel": 20000,
-   "min": 70000,
-   "max": 1520000,
+   "min": 170000,
+   "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "non"
+   "turbo": "enjeu"
   },
   {
    "nom": "Edwynn & Matheo",
@@ -83,7 +83,7 @@
     "mnardin"
    ],
    "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -120,7 +120,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -134,7 +134,7 @@
     "Torzak"
    ],
    "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -147,7 +147,7 @@
     "ptiprout"
    ],
    "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -160,12 +160,12 @@
     "Gelo35"
    ],
    "reel": 20000,
-   "min": 195000,
+   "min": 170000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:36:21.499Z"
+ "majLe": "2026-12-05T08:46:21.333Z"
 }
