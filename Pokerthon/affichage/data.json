@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 8,
+   "restants": 7,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -69,12 +69,12 @@
     "Philluck",
     "bakounine"
    ],
-   "reel": 60000,
+   "reel": 110000,
    "min": 110000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 110000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Brelan d'Hommes",
@@ -111,7 +111,7 @@
     "mnardin"
    ],
    "reel": 60000,
-   "min": 110000,
+   "min": 135000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -202,7 +202,7 @@
     "Sinrany"
    ],
    "reel": 20000,
-   "min": 110000,
+   "min": 135000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -229,7 +229,7 @@
     "salonic"
    ],
    "reel": 20000,
-   "min": 110000,
+   "min": 135000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -281,7 +281,7 @@
     "GoulBzh"
    ],
    "reel": 60000,
-   "min": 110000,
+   "min": 135000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -307,7 +307,7 @@
     "Kapla"
    ],
    "reel": 60000,
-   "min": 110000,
+   "min": 135000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -320,7 +320,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 110000,
+   "min": 135000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -359,7 +359,7 @@
     "LeMalouinFou"
    ],
    "reel": 60000,
-   "min": 110000,
+   "min": 135000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -419,5 +419,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:18:21.347Z"
+ "majLe": "2026-12-05T13:20:21.346Z"
 }
