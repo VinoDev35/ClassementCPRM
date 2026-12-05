@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 7,
+   "restants": 6,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -49,17 +49,18 @@
    "turbo": "elimine"
   },
   {
-   "nom": "Les Licornes",
+   "nom": "Laurel et Hardy",
    "pseudos": [
-    "The Max",
-    "swidi"
+    "vincesou35",
+    "Jaguar",
+    "Sinrany"
    ],
-   "reel": 110000,
-   "min": 160000,
-   "max": 810000,
+   "reel": 20000,
+   "min": 170000,
+   "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "elimine"
+   "turbo": "enjeu"
   }
  ],
  "equipes": [
@@ -110,12 +111,12 @@
     "Bigi353",
     "mnardin"
    ],
-   "reel": 60000,
+   "reel": 135000,
    "min": 135000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 135000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Factory172",
@@ -202,7 +203,7 @@
     "Sinrany"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 170000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -229,7 +230,7 @@
     "salonic"
    ],
    "reel": 20000,
-   "min": 145000,
+   "min": 170000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -281,7 +282,7 @@
     "GoulBzh"
    ],
    "reel": 60000,
-   "min": 135000,
+   "min": 160000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -307,7 +308,7 @@
     "Kapla"
    ],
    "reel": 60000,
-   "min": 135000,
+   "min": 160000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -320,7 +321,7 @@
     "manchot"
    ],
    "reel": 60000,
-   "min": 135000,
+   "min": 160000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -359,7 +360,7 @@
     "LeMalouinFou"
    ],
    "reel": 60000,
-   "min": 135000,
+   "min": 160000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -419,5 +420,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:26:21.342Z"
+ "majLe": "2026-12-05T13:30:21.340Z"
 }
