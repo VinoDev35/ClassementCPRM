@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 15,
-   "inscrits": 15,
+   "restants": 2,
+   "inscrits": 2,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 15,
-   "inscrits": 15,
+   "restants": 1,
+   "inscrits": 1,
    "vainqueur": null
   }
  ],
@@ -21,30 +21,15 @@
   "restantes": 24,
   "total": 24
  },
- "top3": [],
- "equipes": [
+ "top3": [
   {
-   "nom": "Bonnie and clyde",
+   "nom": "Team Picsou",
    "pseudos": [
-    "Philluck",
-    "bakounine"
+    "John",
+    "ptiprout"
    ],
    "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Brelan d'Hommes",
-   "pseudos": [
-    "neerg",
-    "noah_ma",
-    "Axel"
-   ],
-   "reel": 20000,
-   "min": 100000,
+   "min": 820000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -53,159 +38,28 @@
   {
    "nom": "Chaussettes Trouées",
    "pseudos": [
-    "bzhlesuisse",
     "Merzhin"
    ],
    "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
+   "min": 320000,
+   "max": 1520000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
+   "turbo": "non"
+  }
+ ],
+ "equipes": [
   {
-   "nom": "Edwynn & Matheo",
+   "nom": "Chaussettes Trouées",
    "pseudos": [
-    "Bigi353",
-    "mnardin"
+    "Merzhin"
    ],
    "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
+   "min": 320000,
+   "max": 1520000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Feu Naturel",
-   "pseudos": [
-    "Naturel",
-    "FireslingR"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "GUY XVI",
-   "pseudos": [
-    "tkr-35",
-    "teteil"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Jabba The Bluff",
-   "pseudos": [
-    "Anakim",
-    "Skybluffer"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "LA CLIC",
-   "pseudos": [
-    "LECOLVERT",
-    "Osorio"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Los Fishos Hermanos",
-   "pseudos": [
-    "Lone974",
-    "GoulBzh"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "OH BB",
-   "pseudos": [
-    "XERWAX",
-    "Kylian7",
-    "Kapla"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Oui oui",
-   "pseudos": [
-    "mathis3535",
-    "ehehoui"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Sexion d'assaut",
-   "pseudos": [
-    "MathisLrg",
-    "gims449"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Tapis ou pastis",
-   "pseudos": [
-    "Bayern2Monik",
-    "PayePourVoir"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
-  },
-  {
-   "nom": "Team Nord ouest",
-   "pseudos": [
-    "Bouma35",
-    "tipennoo"
-   ],
-   "reel": 20000,
-   "min": 100000,
-   "max": 2020000,
-   "enJeu": true,
-   "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "non"
   },
   {
    "nom": "Team Picsou",
@@ -214,12 +68,12 @@
     "ptiprout"
    ],
    "reel": 20000,
-   "min": 100000,
+   "min": 820000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T07:20:39.146Z"
+ "majLe": "2026-12-05T07:27:10.446Z"
 }
