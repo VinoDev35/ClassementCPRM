@@ -5,7 +5,7 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 5,
+   "restants": 4,
    "inscrits": 27,
    "vainqueur": null
   },
@@ -18,7 +18,7 @@
   }
  ],
  "enveloppes": {
-  "restantes": 4,
+  "restantes": 3,
   "total": 24
  },
  "top3": [
@@ -42,8 +42,8 @@
     "Manigoldo"
    ],
    "reel": 260000,
-   "min": 385000,
-   "max": 885000,
+   "min": 410000,
+   "max": 785000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -56,8 +56,8 @@
     "salonic"
    ],
    "reel": 45000,
-   "min": 320000,
-   "max": 1170000,
+   "min": 345000,
+   "max": 1070000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -230,8 +230,8 @@
     "salonic"
    ],
    "reel": 45000,
-   "min": 320000,
-   "max": 1170000,
+   "min": 345000,
+   "max": 1070000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -255,11 +255,11 @@
     "The Max",
     "swidi"
    ],
-   "reel": 110000,
+   "reel": 235000,
    "min": 235000,
-   "max": 735000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 235000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -334,8 +334,8 @@
     "Manigoldo"
    ],
    "reel": 260000,
-   "min": 385000,
-   "max": 885000,
+   "min": 410000,
+   "max": 785000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -373,8 +373,8 @@
     "PayePourVoir"
    ],
    "reel": 110000,
-   "min": 235000,
-   "max": 735000,
+   "min": 260000,
+   "max": 635000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -412,13 +412,13 @@
     "bzhlesuisse",
     "Gelo35"
    ],
-   "reel": 85000,
-   "min": 210000,
+   "reel": 185000,
+   "min": 335000,
    "max": 710000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T14:00:21.347Z"
+ "majLe": "2026-12-05T14:04:21.339Z"
 }
