@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 19,
-   "inscrits": 19,
+   "restants": 21,
+   "inscrits": 21,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 19,
-   "inscrits": 19,
+   "restants": 21,
+   "inscrits": 21,
    "vainqueur": null
   }
  ],
@@ -91,6 +91,19 @@
    "turbo": "enjeu"
   },
   {
+   "nom": "GUY XVI",
+   "pseudos": [
+    "tkr-35",
+    "teteil"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
    "nom": "LA CLIC",
    "pseudos": [
     "LECOLVERT",
@@ -109,6 +122,19 @@
     "Melvin",
     "legalshot",
     "salonic"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Les Kinés ou pas",
+   "pseudos": [
+    "w4rren",
+    "Torzak"
    ],
    "reel": 20000,
    "min": 100000,
@@ -170,10 +196,11 @@
    "turbo": "enjeu"
   },
   {
-   "nom": "Oui oui",
+   "nom": "OH BB",
    "pseudos": [
-    "mathis3535",
-    "manchot"
+    "XERWAX",
+    "Kylian7",
+    "Kapla"
    ],
    "reel": 20000,
    "min": 100000,
@@ -183,10 +210,10 @@
    "turbo": "enjeu"
   },
   {
-   "nom": "Président Fou",
+   "nom": "Oui oui",
    "pseudos": [
-    "w4rren",
-    "Torzak"
+    "mathis3535",
+    "manchot"
    ],
    "reel": 20000,
    "min": 100000,
@@ -275,5 +302,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T09:02:21.341Z"
+ "majLe": "2026-12-05T09:04:21.340Z"
 }
