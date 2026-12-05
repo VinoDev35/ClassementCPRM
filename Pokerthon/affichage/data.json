@@ -12,7 +12,7 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 11,
+   "restants": 8,
    "inscrits": 26,
    "vainqueur": null
   }
@@ -70,7 +70,7 @@
     "bakounine"
    ],
    "reel": 60000,
-   "min": 100000,
+   "min": 110000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -111,7 +111,7 @@
     "mnardin"
    ],
    "reel": 60000,
-   "min": 100000,
+   "min": 110000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -148,12 +148,12 @@
     "tkr-35",
     "teteil"
    ],
-   "reel": 60000,
+   "reel": 100000,
    "min": 100000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 100000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Gwenan Du",
@@ -161,12 +161,12 @@
     "ALLMAN24",
     "valine77"
    ],
-   "reel": 85000,
+   "reel": 125000,
    "min": 125000,
-   "max": 585000,
-   "enJeu": true,
+   "max": 125000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Jabba The Bluff",
@@ -202,7 +202,7 @@
     "Sinrany"
    ],
    "reel": 20000,
-   "min": 100000,
+   "min": 110000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -229,7 +229,7 @@
     "salonic"
    ],
    "reel": 20000,
-   "min": 100000,
+   "min": 110000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -281,7 +281,7 @@
     "GoulBzh"
    ],
    "reel": 60000,
-   "min": 100000,
+   "min": 110000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -307,7 +307,7 @@
     "Kapla"
    ],
    "reel": 60000,
-   "min": 100000,
+   "min": 110000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -320,7 +320,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 100000,
+   "min": 110000,
    "max": 1220000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -359,7 +359,7 @@
     "LeMalouinFou"
    ],
    "reel": 60000,
-   "min": 100000,
+   "min": 110000,
    "max": 560000,
    "enJeu": true,
    "chaos": "elimine",
@@ -371,12 +371,12 @@
     "Bayern2Monik",
     "PayePourVoir"
    ],
-   "reel": 45000,
+   "reel": 85000,
    "min": 125000,
-   "max": 1245000,
+   "max": 785000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Team Nord ouest",
@@ -419,5 +419,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:14:21.337Z"
+ "majLe": "2026-12-05T13:18:21.347Z"
 }
