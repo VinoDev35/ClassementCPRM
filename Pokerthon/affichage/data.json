@@ -5,7 +5,7 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 6,
+   "restants": 5,
    "inscrits": 27,
    "vainqueur": null
   },
@@ -18,7 +18,7 @@
   }
  ],
  "enveloppes": {
-  "restantes": 5,
+  "restantes": 4,
   "total": 24
  },
  "top3": [
@@ -28,11 +28,11 @@
     "LECOLVERT",
     "Osorio"
    ],
-   "reel": 560000,
+   "reel": 660000,
    "min": 660000,
-   "max": 1210000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 660000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -42,8 +42,8 @@
     "Manigoldo"
    ],
    "reel": 260000,
-   "min": 360000,
-   "max": 910000,
+   "min": 385000,
+   "max": 885000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -56,8 +56,8 @@
     "salonic"
    ],
    "reel": 45000,
-   "min": 270000,
-   "max": 1195000,
+   "min": 295000,
+   "max": 1170000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -188,11 +188,11 @@
     "LECOLVERT",
     "Osorio"
    ],
-   "reel": 560000,
+   "reel": 660000,
    "min": 660000,
-   "max": 1210000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 660000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "elimine"
   },
   {
@@ -230,8 +230,8 @@
     "salonic"
    ],
    "reel": 45000,
-   "min": 270000,
-   "max": 1195000,
+   "min": 295000,
+   "max": 1170000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -256,8 +256,8 @@
     "swidi"
    ],
    "reel": 110000,
-   "min": 210000,
-   "max": 760000,
+   "min": 235000,
+   "max": 735000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -334,8 +334,8 @@
     "Manigoldo"
    ],
    "reel": 260000,
-   "min": 360000,
-   "max": 910000,
+   "min": 385000,
+   "max": 885000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -372,8 +372,8 @@
     "Bayern2Monik",
     "PayePourVoir"
    ],
-   "reel": 85000,
-   "min": 185000,
+   "reel": 110000,
+   "min": 235000,
    "max": 735000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -413,12 +413,12 @@
     "Gelo35"
    ],
    "reel": 85000,
-   "min": 185000,
-   "max": 735000,
+   "min": 210000,
+   "max": 710000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T13:42:21.347Z"
+ "majLe": "2026-12-05T13:46:21.342Z"
 }
