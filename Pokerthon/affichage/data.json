@@ -5,20 +5,20 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 19,
+   "restants": 18,
    "inscrits": 27,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 23,
+   "restants": 22,
    "inscrits": 26,
    "vainqueur": null
   }
  ],
  "enveloppes": {
-  "restantes": 20,
+  "restantes": 19,
   "total": 24
  },
  "top3": [
@@ -28,9 +28,22 @@
     "The Max",
     "swidi"
    ],
+   "reel": 85000,
+   "min": 125000,
+   "max": 1535000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "elimine"
+  },
+  {
+   "nom": "Gwenan Du",
+   "pseudos": [
+    "ALLMAN24",
+    "valine77"
+   ],
    "reel": 45000,
    "min": 125000,
-   "max": 2020000,
+   "max": 1995000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -47,20 +60,6 @@
    "enJeu": false,
    "chaos": "elimine",
    "turbo": "elimine"
-  },
-  {
-   "nom": "Brelan d'Hommes",
-   "pseudos": [
-    "neerg",
-    "noah_ma",
-    "Axel"
-   ],
-   "reel": 60000,
-   "min": 100000,
-   "max": 560000,
-   "enJeu": true,
-   "chaos": "elimine",
-   "turbo": "enjeu"
   }
  ],
  "equipes": [
@@ -72,7 +71,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -123,11 +122,11 @@
    "pseudos": [
     "Factory172"
    ],
-   "reel": 20000,
+   "reel": 60000,
    "min": 60000,
-   "max": 1495000,
-   "enJeu": true,
-   "chaos": "enjeu",
+   "max": 60000,
+   "enJeu": false,
+   "chaos": "elimine",
    "turbo": "non"
   },
   {
@@ -138,7 +137,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -162,8 +161,8 @@
     "ALLMAN24",
     "valine77"
    ],
-   "reel": 20000,
-   "min": 100000,
+   "reel": 45000,
+   "min": 125000,
    "max": 1995000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -177,7 +176,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -190,7 +189,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1535000,
+   "max": 1510000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -204,7 +203,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -217,7 +216,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -231,7 +230,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -255,12 +254,12 @@
     "The Max",
     "swidi"
    ],
-   "reel": 45000,
+   "reel": 85000,
    "min": 125000,
-   "max": 2020000,
+   "max": 1535000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Les poneys",
@@ -270,7 +269,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -283,7 +282,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -296,7 +295,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -309,7 +308,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -322,7 +321,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -335,7 +334,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -348,7 +347,7 @@
    ],
    "reel": 60000,
    "min": 100000,
-   "max": 1535000,
+   "max": 1510000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "elimine"
@@ -374,7 +373,7 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
@@ -414,11 +413,11 @@
    ],
    "reel": 20000,
    "min": 100000,
-   "max": 1995000,
+   "max": 1970000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T11:24:21.342Z"
+ "majLe": "2026-12-05T12:22:21.353Z"
 }
