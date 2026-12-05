@@ -5,15 +5,15 @@
   {
    "cle": "chaos",
    "nom": "Mystery Bounty Chaos",
-   "restants": 18,
-   "inscrits": 18,
+   "restants": 19,
+   "inscrits": 19,
    "vainqueur": null
   },
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 18,
-   "inscrits": 18,
+   "restants": 19,
+   "inscrits": 19,
    "vainqueur": null
   }
  ],
@@ -106,6 +106,7 @@
   {
    "nom": "Les gambleurs",
    "pseudos": [
+    "Melvin",
     "legalshot",
     "salonic"
    ],
@@ -185,7 +186,7 @@
    "nom": "Président Fou",
    "pseudos": [
     "w4rren",
-    "LeMalouinFou"
+    "Torzak"
    ],
    "reel": 20000,
    "min": 100000,
@@ -211,7 +212,20 @@
    "nom": "Sur un malentendu",
    "pseudos": [
     "Ex voto",
-    "Torzak"
+    "LeMalouinFou"
+   ],
+   "reel": 20000,
+   "min": 100000,
+   "max": 2020000,
+   "enJeu": true,
+   "chaos": "enjeu",
+   "turbo": "enjeu"
+  },
+  {
+   "nom": "Tapis ou pastis",
+   "pseudos": [
+    "Bayern2Monik",
+    "PayePourVoir"
    ],
    "reel": 20000,
    "min": 100000,
@@ -261,5 +275,5 @@
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T09:00:21.340Z"
+ "majLe": "2026-12-05T09:02:21.341Z"
 }
