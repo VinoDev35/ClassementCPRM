@@ -1,6 +1,6 @@
 {
  "version": 1,
- "phase": "matin",
+ "phase": "fin",
  "tournois": [
   {
    "cle": "chaos",
@@ -12,9 +12,9 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 2,
+   "restants": 1,
    "inscrits": 26,
-   "vainqueur": null
+   "vainqueur": "Los Fishos Hermanos"
   }
  ],
  "enveloppes": {
@@ -50,18 +50,17 @@
    "turbo": "elimine"
   },
   {
-   "nom": "Les gambleurs",
+   "nom": "Los Fishos Hermanos",
    "pseudos": [
-    "Melvin",
-    "legalshot",
-    "salonic"
+    "Lone974",
+    "GoulBzh"
    ],
-   "reel": 495000,
-   "min": 495000,
-   "max": 495000,
+   "reel": 560000,
+   "min": 560000,
+   "max": 560000,
    "enJeu": false,
    "chaos": "elimine",
-   "turbo": "elimine"
+   "turbo": "vainqueur"
   }
  ],
  "equipes": [
@@ -282,12 +281,12 @@
     "Lone974",
     "GoulBzh"
    ],
-   "reel": 60000,
-   "min": 360000,
+   "reel": 560000,
+   "min": 560000,
    "max": 560000,
-   "enJeu": true,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "vainqueur"
   },
   {
    "nom": "Moustache team",
@@ -308,12 +307,12 @@
     "Kylian7",
     "Kapla"
    ],
-   "reel": 60000,
+   "reel": 360000,
    "min": 360000,
-   "max": 560000,
-   "enJeu": true,
+   "max": 360000,
+   "enJeu": false,
    "chaos": "elimine",
-   "turbo": "enjeu"
+   "turbo": "elimine"
   },
   {
    "nom": "Oui oui",
@@ -421,5 +420,5 @@
    "turbo": "elimine"
   }
  ],
- "majLe": "2026-12-05T14:22:21.456Z"
+ "majLe": "2026-12-05T14:38:21.354Z"
 }
