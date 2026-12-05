@@ -12,8 +12,8 @@
   {
    "cle": "turbo",
    "nom": "Turbo Classique",
-   "restants": 6,
-   "inscrits": 6,
+   "restants": 7,
+   "inscrits": 7,
    "vainqueur": null
   }
  ],
@@ -29,7 +29,7 @@
     "Happy"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -42,20 +42,20 @@
     "mnardin"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   },
   {
-   "nom": "Oui oui",
+   "nom": "Los Fishos Hermanos",
    "pseudos": [
-    "mathis3535",
-    "manchot"
+    "Lone974",
+    "GoulBzh"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -70,7 +70,7 @@
     "Happy"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -83,7 +83,7 @@
     "mnardin"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -104,14 +104,15 @@
   {
    "nom": "Los Fishos Hermanos",
    "pseudos": [
-    "Lone974"
+    "Lone974",
+    "GoulBzh"
    ],
    "reel": 20000,
-   "min": 70000,
-   "max": 1520000,
+   "min": 145000,
+   "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
-   "turbo": "non"
+   "turbo": "enjeu"
   },
   {
    "nom": "Oui oui",
@@ -120,7 +121,7 @@
     "manchot"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -134,7 +135,7 @@
     "Torzak"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -147,7 +148,7 @@
     "ptiprout"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
@@ -160,12 +161,12 @@
     "Gelo35"
    ],
    "reel": 20000,
-   "min": 170000,
+   "min": 145000,
    "max": 2020000,
    "enJeu": true,
    "chaos": "enjeu",
    "turbo": "enjeu"
   }
  ],
- "majLe": "2026-12-05T08:46:21.333Z"
+ "majLe": "2026-12-05T08:50:21.333Z"
 }
